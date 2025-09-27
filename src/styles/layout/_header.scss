@@ -1,0 +1,36 @@
+.header {
+  @include flex-center;
+  height: px-to-rem(80);
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  padding: 45px 0px 0px 0px;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  
+  &__right {
+    @include flex-center;
+    gap: 100px;
+    &__navlinks {
+      @include flex-center;
+      gap: 30px;
+    }
+    &__buttons {
+      @include flex-center;
+      gap: 30px;
+      Link {
+        color: #ffffff;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+      }
+      button {
+        color: black;
+        background-color: #ffffff;
+        border-radius: round($number: 50px);
+        height: 48px;
+        width: 147px;
+      }
+    }
+  }
+}

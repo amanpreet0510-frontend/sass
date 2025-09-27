@@ -1,0 +1,28 @@
+{
+  "header": {
+    "logo": {
+      "src": "/logo.png",
+      "alt": "Tokners"
+    },
+    "navLinks": [
+      {
+        "label": "OUR TEAM",
+        "url": "/our-team"
+      },
+      {
+        "label": "TOKENS",
+        "url": "/tokens"
+      },
+      {
+        "label": "CONNECT WALLET",
+        "url": "/connect-wallet"
+      },
+      {
+        "label": "LIGHTPAPER",
+        "url": "/lightpaper"
+      }
+    ],
+    "link": { "src": "SIGN IN", "url": "/signin" },
+    "button": "SIGN UP"
+  }
+}

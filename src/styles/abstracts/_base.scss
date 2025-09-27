@@ -1,0 +1,31 @@
+// styles/base/_base.scss
+.container {
+    width: 100%;
+    max-width: 1600px;           // default desktop width
+    margin: 0 auto;              // center horizontally
+    padding-left: 15px; // horizontal padding
+    padding-right: 15px;
+    box-sizing: border-box;
+  
+    // Medium screens
+    @include respond-to('md') {
+      max-width: 960px;
+      padding-left: px-to-rem(12);
+      padding-right: px-to-rem(12);
+    }
+  
+    // Small screens / mobile
+    @include respond-to('sm') {
+      max-width: 100%;   // full width for mobile
+      padding-left: px-to-rem(8);
+      padding-right: px-to-rem(8);
+    }
+  
+    // Large desktops (e.g., 1920px screens)
+    @media (min-width: 1920px) {
+      max-width: 1600px;         // increase content width for large screens
+      padding-left: px-to-rem(24);
+      padding-right: px-to-rem(24);
+    }
+  }
+  
